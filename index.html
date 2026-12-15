@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusSpace | Peminjaman Fasilitas Kampus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+            <a href="#" class="logo">Campus<span>Space.</span></a>
+            <nav>
+                <a href="#home">Beranda</a>
+                <a href="#fasilitas">Fasilitas</a>
+                <a href="#peminjaman">Peminjaman</a>
+            </nav>
+            <a href="#peminjaman" class="nav-button">Pinjam Sekarang</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="tag">SISTEM INFORMASI KAMPUS</span>
+                    <h1>Temukan dan Pinjam Fasilitas Kampus dengan Mudah.</h1>
+                    <p>
+                        CampusSpace merupakan platform layanan digital yang dirancang untuk
+                        memudahkan mahasiswa dalam mencari informasi, mengakses, dan mengajukan peminjaman berbagai fasilitas Universitas Pamulang.
+                        Melalui sistem yang praktis, informatif, dan terorganisir, CampusSpace mendukung pengelolaan penggunaan fasilitas kampus agar lebih efektif, tertib, dan efisien.
+                    </p>
+                    <a href="#fasilitas" class="primary-button">
+                        Jelajahi Fasilitas →
+                    </a>
+
+                    <div class="hero-info">
+                        <div>
+                            <strong>6+</strong>
+                            <span>Fasilitas</span>
+                        </div>
+                        <div>
+                            <strong>24/7</strong>
+                            <span>Akses Informasi</span>
+                        </div>
+                        <div>
+                            <strong>Easy</strong>
+                            <span>Booking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/gedung.jpeg" alt="Gedung kampus">
+                    <div class="image-caption">
+                        <strong>Campus Facilities</strong>
+                        <span>Fasilitas untuk mendukung kegiatan mahasiswa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="facilities section" id="fasilitas">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="tag">FASILITAS KAMPUS</span>
+                    <h2>Fasilitas yang Tersedia</h2>
+                    <p>Pilih fasilitas yang sesuai dengan kebutuhan kegiatanmu.</p>
+                </div>
+
+                <div class="filter-area">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari nama fasilitas..."
+                    >
+
+                    <select id="statusFilter">
+                        <option value="semua">Semua Status</option>
+                        <option value="Tersedia">Tersedia</option>
+                        <option value="Tidak Tersedia">Tidak Tersedia</option>
+                    </select>
+                </div>
+
+                <div class="facility-grid" id="facilityList">
+
+                    <!-- PERPUSTAKAAN -->
+                    <article class="facility-card">
+                        <img src="images/perpustakaan.jpeg" alt="Perpustakaan">
+                        <div class="card-content">
+                            <span class="category">Pendidikan</span>
+                            <h3>Perpustakaan</h3>
+                            <p>Tempat membaca, belajar, dan mencari referensi akademik.</p>
+                            <div class="facility-detail">
+                                <span>Kapasitas: 100 orang</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Perpustakaan')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- AUDITORIUM -->
+                    <article class="facility-card">
+                        <img src="images/auditorium.jpeg" alt="Auditorium kampus">
+                        <div class="card-content">
+                            <span class="category">Kegiatan</span>
+                            <h3>Auditorium Kampus</h3>
+                            <p>Ruang untuk seminar, rapat, dan kegiatan mahasiswa.</p>
+                            <div class="facility-detail">
+                                <span>Kapasitas: 200 orang</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Auditorium Kampus')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- LABORATORIUM -->
+                    <article class="facility-card">
+                        <img src="images/laboratorium.jpeg" alt="Laboratorium">
+                        <div class="card-content">
+                            <span class="category">Praktikum</span>
+                            <h3>Laboratorium</h3>
+                            <p>Ruang praktikum dengan fasilitas komputer untuk mahasiswa.</p>
+                            <div class="facility-detail">
+                                <span>Kapasitas: 40 orang</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Laboratorium')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- LAPANGAN BASKET -->
+                    <article class="facility-card">
+                        <img src="images/lapangan basket.jpeg" alt="Lapangan basket">
+                        <div class="card-content">
+                            <span class="category">Olahraga</span>
+                            <h3>Lapangan Basket</h3>
+                            <p>Fasilitas olahraga untuk latihan dan kegiatan basket mahasiswa.</p>
+                            <div class="facility-detail">
+                                <span>Untuk kegiatan olahraga</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Lapangan Basket')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- MINI SOCCER -->
+                    <article class="facility-card">
+                        <img src="images/minisoccer.jpeg" alt="Lapangan mini soccer">
+                        <div class="card-content">
+                            <span class="category">Olahraga</span>
+                            <h3>Mini Soccer</h3>
+                            <p>Lapangan untuk bermain sepak bola dan kegiatan olahraga mahasiswa.</p>
+                            <div class="facility-detail">
+                                <span>Untuk kegiatan olahraga</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Mini Soccer')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- RUANG KELAS -->
+                    <article class="facility-card">
+                        <img src="images/ruang kelas.jpeg" alt="Ruang kelas">
+                        <div class="card-content">
+                            <span class="category">Pendidikan</span>
+                            <h3>Ruang Kelas</h3>
+                            <p>Ruangan untuk kegiatan belajar, diskusi, dan presentasi mahasiswa.</p>
+                            <div class="facility-detail">
+                                <span>Untuk kegiatan akademik</span>
+                                <span class="available">Tersedia</span>
+                            </div>
+                            <button class="book-button" onclick="pilihFasilitas('Ruang Kelas')">
+                                Pinjam Fasilitas
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="booking section" id="peminjaman">
+            <div class="container booking-container">
+                <div class="section-heading">
+                    <span class="tag">FORMULIR PEMINJAMAN</span>
+                    <h2>Ajukan Peminjaman Fasilitas</h2>
+                    <p>Lengkapi data berikut untuk mengajukan peminjaman.</p>
+                </div>
+
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nim">NIM</label>
+                        <input type="text" id="nim" placeholder="Masukkan NIM">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fasilitas">Pilih Fasilitas</label>
+                        <select id="fasilitas">
+                            <option value="">-- Pilih Fasilitas --</option>
+                            <option value="Perpustakaan">Perpustakaan</option>
+                            <option value="Auditorium Kampus">Auditorium Kampus</option>
+                            <option value="Laboratorium">Laboratorium</option>
+                            <option value="Lapangan Basket">Lapangan Basket</option>
+                            <option value="Mini Soccer">Mini Soccer</option>
+                            <option value="Ruang Kelas">Ruang Kelas</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Peminjaman</label>
+                            <input type="date" id="tanggal">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="waktu">Waktu Peminjaman</label>
+                            <input type="time" id="waktu">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="keperluan">Keperluan</label>
+                        <textarea id="keperluan" rows="4"
+                            placeholder="Jelaskan tujuan peminjaman..."></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button submit-button">
+                        Kirim Pengajuan
+                    </button>
+                </form>
+
+                <div id="errorMessage" class="error-message"></div>
+                <div id="result"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <h3>CampusSpace.</h3>
+            <p>Sistem Informasi Peminjaman Fasilitas Kampus.</p>
+            <p>© 2026 CampusSpace. Project Pemrograman Web 1.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
